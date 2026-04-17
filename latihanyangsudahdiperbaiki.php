@@ -49,7 +49,7 @@ function loginAdmin($conn, $username, $password) {
 
 $errorMessage = null;
 
-// jika sudah login
+// jika sudah login ke dashboard
 if (isAdminLoggedIn()) {
     redirect("index.php");
 }
